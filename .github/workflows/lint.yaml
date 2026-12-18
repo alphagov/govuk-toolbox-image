@@ -1,4 +1,6 @@
 name: Run linters/fixers
+permissions:
+  contents: read
 on: [push]
 jobs:
   hadolint:
@@ -7,6 +9,7 @@ jobs:
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
+        persist-credentials: false
         show-progress: false
     - uses: jbergstroem/hadolint-gh-action@d2f58da7f4f242dc0b6c5ef882ad4f8e871ba96b  # v1.15.0
       with:
