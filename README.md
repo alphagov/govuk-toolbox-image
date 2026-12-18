@@ -22,9 +22,9 @@ docker build --secret id=zscaler_ca,src=$HOME/.docker/certs/zscaler.crt -t toolb
 ## Maintenance
 ### Deployment
 
-[release](https://github.com/alphagov/govuk-toolbox-image/blob/0fa1bb15d14185c8e42e3762a4f18c5879a96ba2/.github/workflows/release.yml) runs on a merge
+[release](https://github.com/alphagov/govuk-toolbox-image/blob/main/.github/workflows/release.yml) runs on a merge
 to main which tags the commit and creates a [GitHub release](https://github.com/alphagov/govuk-toolbox-image/releases)
-(e.g. `v1`). [build-and-publish-image](https://github.com/alphagov/govuk-toolbox-image/blob/0fa1bb15d14185c8e42e3762a4f18c5879a96ba2/.github/workflows/deploy.yml)
+(e.g. `v1`). [build-multiarch](https://github.com/alphagov/govuk-toolbox-image/blob/main/.github/workflows/build-multiarch.yml)
 creates and pushes both an amd64 and arm build to GHCR and ECR tagged with that version.
 
 ### Team
